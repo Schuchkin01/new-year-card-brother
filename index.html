@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07131b">
+<title>С Новым годом, брат ✦</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&family=Marck+Script&display=swap');
+:root{--ink:#f7f3e9;--muted:#b7c3c4;--gold:#e4c98f;--night:#07131b;--violet:#a66bff}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100vh;overflow:hidden;color:#fff7ec;background:radial-gradient(ellipse at 12% 12%,rgba(31,105,94,.32),transparent 42%),radial-gradient(ellipse at 88% 82%,rgba(139,103,54,.20),transparent 42%),linear-gradient(135deg,#07131b 0%,#10232b 52%,#08151b 100%);font-family:'Cormorant Garamond',Georgia,serif}
+body{font-family:Manrope,system-ui,sans-serif;overflow:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 110%,rgba(38,91,83,.34),transparent 55%),radial-gradient(ellipse at 12% 18%,rgba(49,93,105,.22),transparent 38%),linear-gradient(145deg,#07131b 0%,#10232b 48%,#07131b 100%)}
+.grain{position:fixed;inset:0;opacity:.10;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.flake{position:absolute;top:-20px;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.6;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(35px,110vh,0)}}
+main{position:relative;z-index:2;min-height:100svh;display:grid;place-items:center;padding:26px}
+.card{width:min(760px,100%);min-height:min(650px,calc(100svh - 52px));display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(28px,6vw,68px);position:relative;border:1px solid rgba(228,201,143,.34);border-radius:8px;background:linear-gradient(145deg,rgba(18,42,49,.88),rgba(7,19,27,.88));box-shadow:0 34px 110px rgba(0,0,0,.46),inset 0 0 70px rgba(228,201,143,.035);backdrop-filter:blur(14px);text-align:center}
+.card:before,.card:after{content:"✧";position:absolute;color:var(--gold);opacity:.85;font-size:22px}.card:before{top:18px;left:20px}.card:after{right:20px;bottom:18px}
+.kicker{font-size:10px;letter-spacing:.30em;text-transform:uppercase;color:var(--gold);margin-bottom:30px;font-weight:600}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.04;margin:0}h1{font-size:clamp(58px,11vw,104px);letter-spacing:-.045em;text-shadow:0 8px 36px rgba(228,201,143,.13)}h2{font-size:clamp(40px,7vw,68px);letter-spacing:-.025em}
+.rule{width:76px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.9;margin:29px auto}
+.copy{max-width:570px;font-size:clamp(16px,2.35vw,20px);line-height:1.82;font-weight:300;color:#edf0eb;white-space:pre-line}
+.subtle{font-size:12px;letter-spacing:.12em;color:var(--muted);margin-top:24px}
+.actions{height:58px;margin-top:30px;display:flex;align-items:center;justify-content:center}
+@keyframes buttonIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.screen.visible .actions button{opacity:0;animation:buttonIn .65s ease 1.8s forwards}
+button{border:1px solid rgba(228,201,143,.72);border-radius:2px;background:rgba(228,201,143,.045);color:var(--ink);padding:15px 34px;font:600 10px Manrope,sans-serif;letter-spacing:.23em;text-transform:uppercase;cursor:pointer;transition:background .25s,border-color .25s,transform .25s}button:hover{background:var(--gold);border-color:var(--gold);color:#102027;transform:translateY(-2px)}button:focus-visible{outline:2px solid white;outline-offset:4px}
+.screen{display:none;opacity:0;transform:translateY(16px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1);width:100%}.screen.active{display:block}.screen.visible{opacity:1;transform:translateY(0)}
+.flame-wrap{height:120px;display:grid;place-items:center;margin:10px auto 18px}.flame{font-size:90px;filter:drop-shadow(0 0 12px rgba(166,107,255,.8)) drop-shadow(0 0 32px rgba(111,63,255,.6));animation:flame 2s ease-in-out infinite}
+@keyframes flame{0%,100%{transform:scale(1) rotate(-3deg);filter:drop-shadow(0 0 12px #9c62ff)}50%{transform:scale(1.09) rotate(3deg);filter:drop-shadow(0 0 28px #a66bff)}}
+.marker-line{font-family:"Marck Script",cursive;font-size:clamp(22px,4vw,31px);color:#f1d8a5;display:inline-block;transform:rotate(-2deg);margin:0 3px}.crossed{position:relative;display:inline-block;font-family:"Marck Script",cursive;color:#f1d8a5;font-size:1.15em}.crossed:after{content:"";position:absolute;left:-4%;right:-4%;top:52%;height:3px;background:#d56a68;transform:rotate(-8deg);border-radius:50%}
+.card-note{font-size:12px;letter-spacing:.035em;color:#b7c3c4;margin:13px 0 -7px;font-style:italic}.message{text-align:left;max-width:570px;padding:0 4px}.message .copy{font-size:clamp(15px,2.2vw,18px);line-height:1.9}.final-title{font-size:clamp(58px,12vw,112px);text-shadow:0 0 35px rgba(216,195,155,.25)}.final-note{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(20px,3vw,27px);color:#e2d5bd;margin-top:20px}
+#fireworks{position:fixed;inset:0;width:100%;height:100%;z-index:8;pointer-events:none}
+@media(max-width:520px){main{padding:16px}.card{min-height:calc(100svh - 32px);padding:30px 23px;border-radius:6px}.kicker{margin-bottom:20px}.rule{margin:20px auto}.copy{line-height:1.7}.message{text-align:center}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="grain"></div><div class="snow" id="snow"></div><canvas id="fireworks"></canvas>
+<main><section class="card">
+  <div class="screen active visible" data-screen="0">
+    <div class="kicker">маленькое новогоднее послание</div>
+    <h1>С Новым<br>годом, брат!</h1><div class="rule"></div>
+    <p class="copy">Для одного из самых важных людей в моей жизни.</p>
+    <div class="actions"><button class="next">Дальше</button></div>
+  </div>
+  <div class="screen" data-screen="1">
+    <div class="kicker">одна важная мысль</div><h2>Знаешь…</h2><div class="rule"></div>
+    <p class="copy">Я не всегда умею нормально выражать свои мысли, но хочу, чтобы ты знал: я реально рад, что мы с тобой познакомились. Спасибо за наши разговоры, приколы и все моменты, которые уже успели пережить вместе.</p>
+    <div class="actions"><button class="next">Дальше</button></div>
+  </div>
+  <div class="screen" data-screen="2">
+    <div class="kicker">это важно помнить</div><h2>Я рядом</h2>
+    <div class="flame-wrap"><div class="flame">✦</div></div>
+    <p class="copy">Что бы ни происходило и куда бы нас ни занесла жизнь, ты можешь рассчитывать на меня. Не только когда всё хорошо, но и когда становится сложно. Брат есть брат.</p>
+    <div class="actions"><button class="next">Дальше</button></div>
+  </div>
+  <div class="screen" data-screen="3">
+    <div class="kicker">а теперь — от души</div><h2>С Новым годом!</h2>
+    <p class="card-note">(на тот случай, если не сможешь разобрать мой почерк на открытке)</p>
+    <div class="rule"></div><div class="message">
+    <p class="copy">С новым годом, поздравляю! Желаю, чтобы у тебя всё получилось, долбоёбик мой 🖤, чтобы у тебя всё получилось. И знай: что бы ни произошло, я твой брат, и ты всегда можешь на меня положиться.</p></div>
+    <div class="actions"><button class="next">Дальше</button></div>
+  </div>
+  <div class="screen" data-screen="4">
+    <div class="kicker">и последнее</div><h2>Спасибо за всё,<br>брат.</h2><div class="rule"></div>
+    <p class="copy">Ценю тебя и нашу дружбу. Пусть в новом году будет больше поводов радоваться, меньше проблем и побольше крутых историй, которые мы потом будем вспоминать.</p>
+    <div class="actions"><button class="next">Дальше</button></div>
+  </div>
+  <div class="screen" data-screen="5">
+    <div class="kicker">до встречи в новом году</div><h1 class="final-title">С Новым<br>годом!</h1><div class="rule"></div>
+    <p class="copy">Твой брат. Всегда.</p>
+  </div>
+</section></main>
+<script>
+const snow=document.getElementById('snow');
+for(let i=0;i<65;i++){const f=document.createElement('i');f.className='flake';f.style.left=Math.random()*100+'%';f.style.animationDuration=(9+Math.random()*15)+'s';f.style.animationDelay=(-Math.random()*20)+'s';f.style.opacity=(.18+Math.random()*.55);f.style.transform=`scale(${.5+Math.random()*1.3})`;snow.appendChild(f)}
+let current=0;const screens=[...document.querySelectorAll('.screen')];
+function show(n){screens[current].classList.remove('visible');setTimeout(()=>{screens[current].classList.remove('active');current=n;screens[current].classList.add('active');requestAnimationFrame(()=>requestAnimationFrame(()=>screens[current].classList.add('visible')));if(n===5)startFireworks()},450)}
+document.querySelectorAll('.next').forEach(b=>b.addEventListener('click',()=>show(Math.min(current+1,5))));
+const canvas=document.getElementById('fireworks'),ctx=canvas.getContext('2d');let particles=[],running=false;
+function resize(){canvas.width=innerWidth*devicePixelRatio;canvas.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}addEventListener('resize',resize);resize();
+function burst(){const x=innerWidth*(.18+Math.random()*.64),y=innerHeight*(.12+Math.random()*.48),h=Math.random()<.5?42:Math.random()<.5?275:210;for(let i=0;i<75;i++){let a=Math.PI*2*i/75+Math.random()*.08,s=1.2+Math.random()*3.2;particles.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:55+Math.random()*25,h,alpha:1})}}
+function animate(){if(!running)return;ctx.clearRect(0,0,innerWidth,innerHeight);particles=particles.filter(p=>p.life>0);for(const p of particles){p.x+=p.vx;p.y+=p.vy;p.vy+=.018;p.vx*=.99;p.life--;p.alpha=p.life/75;ctx.beginPath();ctx.fillStyle=`hsla(${p.h},85%,72%,${p.alpha})`;ctx.arc(p.x,p.y,2,0,Math.PI*2);ctx.fill()}requestAnimationFrame(animate)}
+function startFireworks(){if(running)return;running=true;burst();setInterval(()=>{if(current===5)burst()},1100);animate()}
+</script>
+</body>
+</html>
